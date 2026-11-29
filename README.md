@@ -1,7 +1,3 @@
-<div align="center">
-
-<img src="docs/readme/anatomation-cover.jpg" alt="Anatomation poster with a robotic arm, a heart, and bold retro computer windows" width="100%">
-
 # Anatomation
 
 **Practise surgery with your own hands: a glove-tracked surgical simulator with an AI coach.**
